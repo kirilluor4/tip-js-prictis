@@ -9,12 +9,15 @@
 
 ## Практические работы
 
+### KR1
 - [Практическая работа № 1](./practice-01/README.md)
 - [Практическая работа № 2](./practice-02/README.md)
 - [Практическая работа № 3](./practice-03/README.md)
+### KR2
 - [Практическая работа № 4](./practice-04/README.md)
 - [Практическая работа № 5](./practice-05/README.md)
 - [Практическая работа № 6](./practice-06/README.md)
+### KR3
 - [Практическая работа № 7](./practice-07/README.md)
 - [Практическая работа № 8](./practice-08/README.md)
 - [Практическая работа № 9](./practice-09/README.md)
