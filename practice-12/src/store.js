@@ -20,6 +20,9 @@ export function createPostgresStore(pool) {
     async listTasks(filters) {
       return withDbErrors(async () => {
         const { text, values } = buildListTasksQuery(filters);
+        // Отладочный вывод собранного SQL: значения уходят только через values.
+        console.log('[debug] listTasks SQL:', text.replace(/\s+/g, ' ').trim());
+        console.log('[debug] listTasks values:', values);
         const { rows } = await pool.query(text, values);
         return rows;
       });
